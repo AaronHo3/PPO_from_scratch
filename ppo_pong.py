@@ -133,15 +133,20 @@ def collect_rollout(envs, net, obs, n_steps, device):
 
     return all_obs, actions, log_probs, values, rewards, dones, obs, scores
 
-def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-4, clip=0.1):
-    """Train the Pong agent, saving it to pong.pt along the way.
+def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-4, clip=0.1,
+          envs=None, save_path="pong.pt", snapshot_dir=None):
+    """Train the Pong agent, saving it to save_path along the way.
+
+    envs is the set of games to play. By default that is Pong against the built-in
+    opponent; selfplay.py passes in two-player games instead. If snapshot_dir is given,
+    a separate copy is kept at every save, so older versions can be compared later.
 
     This connects all the pieces: collect a rollout, compute advantages, then update
     the network with ppo_loss. The learning rate and clip range shrink towards 0, so
     updates get smaller and steadier. The printed score is the average of the last 20
     games, from -21 (lost every point) to +21 (won every point).
     """
-    envs = make_envs()
+    envs = envs or make_envs()
     net = AtariActorCritic(n_actions=envs.action_space.n).to(device)
     optimizer = torch.optim.Adam(net.parameters(), lr=lr, eps=1e-5)
     obs = torch.as_tensor(envs.reset(), device=device)
@@ -196,7 +201,9 @@ def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-
             score = sum(recent_scores) / len(recent_scores)
             print(f"steps {steps:,}  score {score:.1f}  speed {steps / (time.time() - start):.0f}/s")
         if iteration % 500 == 0 or iteration == n_iterations - 1:
-            torch.save(net.state_dict(), "pong.pt")
+            torch.save(net.state_dict(), save_path)
+            if snapshot_dir:
+                torch.save(net.state_dict(), f"{snapshot_dir}/snapshot_{iteration:05d}.pt")
 
     envs.close()
     return net
