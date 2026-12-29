@@ -1,0 +1,83 @@
+{
+  "agent": "selfplay.pt",
+  "results": [
+    {
+      "opponent": "pong.pt (first agent)",
+      "win_rate": 1.0,
+      "average_score": 20.2,
+      "games": 20
+    },
+    {
+      "opponent": "random moves",
+      "win_rate": 1.0,
+      "average_score": 20.4,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_00000",
+      "win_rate": 1.0,
+      "average_score": 19.8,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_00500",
+      "win_rate": 1.0,
+      "average_score": 17.1,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_01000",
+      "win_rate": 1.0,
+      "average_score": 16.4,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_01500",
+      "win_rate": 1.0,
+      "average_score": 13.0,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_02000",
+      "win_rate": 1.0,
+      "average_score": 11.9,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_02500",
+      "win_rate": 1.0,
+      "average_score": 9.4,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_03000",
+      "win_rate": 0.8,
+      "average_score": 5.8,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_03500",
+      "win_rate": 0.85,
+      "average_score": 4.6,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_04000",
+      "win_rate": 0.65,
+      "average_score": 2.5,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_04500",
+      "win_rate": 0.53,
+      "average_score": 0.6,
+      "games": 19
+    },
+    {
+      "opponent": "snapshot_04881 (itself)",
+      "win_rate": 0.5,
+      "average_score": -1.2,
+      "games": 20
+    }
+  ]
+}
