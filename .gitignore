@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Recordings (the README clips live in assets/)
+videos/
+
+# Stable-Baselines3 models from train.py
+*.zip
+
+# Secrets
+.env
