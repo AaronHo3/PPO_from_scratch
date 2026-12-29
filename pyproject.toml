@@ -6,5 +6,6 @@ dependencies = [
     "ale-py>=0.12.1",
     "huggingface-hub>=2.8.0",
     "moviepy>=2.2.1",
+    "pettingzoo[atari]>=1.28.0",
     "stable-baselines3[extra]>=2.9.2",
 ]

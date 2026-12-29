@@ -886,6 +886,25 @@ wheels = [
 ]
 
 [[package]]
+name = "multi-agent-ale-py"
+version = "0.1.12"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/4e/29/db08a20df0fa91bf05ad62060da7a77f650527f7cfe08afc9b299bda7349/multi_agent_ale_py-0.1.12.tar.gz", hash = "sha256:4198102669333788cad3c749f208dd941d52b3a39e5c6e16caeec10b0c9c53aa", size = 552673, upload-time = "2026-04-17T23:28:41.954Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/55/49/9f60be669e81d7951eac90d7286e22db43101fcdea35465c7f343fab1f07/multi_agent_ale_py-0.1.12-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:3b0ca2289fc511d35bfb0a5d3d49ba81b1496fd87d711f93e585b971aeebf666", size = 433645, upload-time = "2026-04-17T23:28:27.452Z" },
+    { url = "https://files.pythonhosted.org/packages/8b/12/68b193b956165335d1ed1048a4bb4e81c7b2fc4a9545906f30d519759444/multi_agent_ale_py-0.1.12-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b91f2ca26cbee8ea04d0fe6d34ba7e4779d6a7c0361e6a3b2acc354d3e787a13", size = 707815, upload-time = "2026-04-17T23:28:29.059Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/3e/7d441c0c201cd28ee0360007d4dce3331dbf152d4caa8f55c9e01a243efc/multi_agent_ale_py-0.1.12-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:d44c89a1b8233196bb74d4bf689bc905d87675419387713686d3b362a48aed3d", size = 433644, upload-time = "2026-04-17T23:28:30.532Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/ea/264312f4a413d1675cbf98cfe2b953f3fce1de881c570164a6e12a2533cd/multi_agent_ale_py-0.1.12-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:748bd1aade8b24e5388ef845dba612088de353a7079d7aaba3920656e0216207", size = 707816, upload-time = "2026-04-17T23:28:32.181Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/2f/9d0061efb035689c425505405e657390dd1e300e10031da41a72f318b0d4/multi_agent_ale_py-0.1.12-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:ffbea15eb0610bebbd706382fe8f9dcc180aa4c726e0197c63cc8e1f14a6d578", size = 433646, upload-time = "2026-04-17T23:28:33.4Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/06/149876d06ca765a9b380587022b7a46fd56f956f7fa170339a5aabe94530/multi_agent_ale_py-0.1.12-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b0ecf9aa61433cd156fcd072e5fedb3d087ade156304e4e06479ccba8a9edeea", size = 707815, upload-time = "2026-04-17T23:28:34.99Z" },
+    { url = "https://files.pythonhosted.org/packages/1b/55/d6a6219d424d587829d02152e7a4fbea28e9590259f50025bd716667b524/multi_agent_ale_py-0.1.12-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:57bc25c445350136fe93495e15f9cb72015f1576abdd8e9adedcb3fab0f30725", size = 433646, upload-time = "2026-04-17T23:28:36.508Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/8b/c96043576e829e7bda0896b3f1f36febd07ba92689f67a510bf46db67a5d/multi_agent_ale_py-0.1.12-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:fa398820ffc68ef706e67cd4dfc91d09286bda7e6c2c1ecf1d9139631d70299d", size = 707817, upload-time = "2026-04-17T23:28:37.677Z" },
+]
+
+[[package]]
 name = "networkx"
 version = "3.7"
 source = { registry = "https://pypi.org/simple" }
@@ -1222,6 +1241,26 @@ wheels = [
 ]
 
 [[package]]
+name = "pettingzoo"
+version = "1.28.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "gymnasium" },
+    { name = "numpy" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/7c/6c/bcb5da8fd3d6f63a9a75f93ba119378c41ba60275dbfda6b3a388fec055d/pettingzoo-1.28.0.tar.gz", hash = "sha256:5e0b763c7d270c7b72028ffee41501dc7b386bb21c6590a84e501edbae811580", size = 503571, upload-time = "2026-11-30T02:46:13.876Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/10/9a/f6d6100650fe81c9a657329fccabeaf94e8e1360936cd6aeb2d044104c31/pettingzoo-1.28.0-py3-none-any.whl", hash = "sha256:0fb11a6c708061e50e1f588440e5a3335e437bee3ae9eaf490afa830d50431b0", size = 712086, upload-time = "2026-11-30T02:46:12.573Z" },
+]
+
+[package.optional-dependencies]
+atari = [
+    { name = "multi-agent-ale-py" },
+    { name = "pygame-ce" },
+]
+
+[[package]]
 name = "pillow"
 version = "11.3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1295,6 +1334,7 @@ dependencies = [
     { name = "ale-py" },
     { name = "huggingface-hub" },
     { name = "moviepy" },
+    { name = "pettingzoo", extra = ["atari"] },
     { name = "stable-baselines3", extra = ["extra"] },
 ]
 
@@ -1303,6 +1343,7 @@ requires-dist = [
     { name = "ale-py", specifier = ">=0.12.1" },
     { name = "huggingface-hub", specifier = ">=2.8.0" },
     { name = "moviepy", specifier = ">=2.2.1" },
+    { name = "pettingzoo", extras = ["atari"], specifier = ">=1.28.0" },
     { name = "stable-baselines3", extras = ["extra"], specifier = ">=2.9.2" },
 ]
 
