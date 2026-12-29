@@ -32,7 +32,7 @@ flowchart TD
 1. **Play:** the network reads the last 4 frames. The actor picks actions and the critic predicts future reward.
 2. **Judge:** Generalized Advantage Estimation (GAE) scores each action against the critic's prediction.
 3. **Learn:** the clipped loss favors actions that went well, while limiting how far each update can move the policy.
-4. **Update:** the weights change 16 times per round, then the agent plays again with fresh data.
+4. **Update:** the weights change 16 times per training iteration, then the agent plays again with fresh data.
 
 This loop runs about 9,800 times over 10 million steps.
 
@@ -55,6 +55,23 @@ uv run watch_pong.py    # record the trained agent to videos/
 uv run ppo_pong.py      # train from scratch (overwrites pong.pt)
 ```
 
-## Future work
+## Self-play (in progress)
 
-- **Self-play:** train the agent against copies of itself instead of the built-in opponent.
+The next goal is an agent that learns by playing against itself. The current agent has only ever faced one opponent, so self-play should make its policy more robust by giving it an opponent that keeps changing and improving.
+
+As a first step, I tested whether the trained agent could already play the two-player version of Pong, over 40 games per matchup:
+
+| Matchup | Wins | Average score (95% margin) |
+|---|:---:|:---:|
+| Control: trained agent vs built-in opponent | 40/40 | +19.9 ± 0.6 |
+| Trained agent (right paddle) vs random | 16/40 | -0.5 ± 4.1 |
+| Trained agent (left paddle) vs random | 21/40 | +1.0 ± 3.5 |
+| Random vs random | 23/40 | +1.8 ± 3.4 |
+
+**The agent did no better than random moves.** The control uses the same frame processing and still wins every game, so that code is not the cause. The likely reason is that the agent only learned the situations its usual opponent creates: the two-player game looks the same, but in my tests the ball moved at steeper angles.
+
+![Trained agent on the right against random moves in two-player Pong](assets/two-player-baseline.gif)
+
+*One game, with the trained agent on the right. It does well here, but its scores across the 40 games ranged from -19 to +21.*
+
+Reproduce it with `uv run two_player_experiment.py`. Next: train an agent through self-play and measure it against this baseline.
