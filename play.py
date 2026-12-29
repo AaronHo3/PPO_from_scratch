@@ -2,6 +2,8 @@
 
     uv run play.py                 # downloaded, pretrained agent
     uv run play.py ppo_pong.zip    # an agent trained with train.py
+
+Only load .zip files you trust: opening one can run code stored inside it.
 """
 import sys
 import ale_py
@@ -15,7 +17,8 @@ gym.register_envs(ale_py)
 
 
 path = sys.argv[1] if len(sys.argv) > 1 else hf_hub_download(
-    "sb3/ppo-PongNoFrameskip-v4", "ppo-PongNoFrameskip-v4.zip")
+    "sb3/ppo-PongNoFrameskip-v4", "ppo-PongNoFrameskip-v4.zip",
+    revision="55ac4cb4184f0d529eeef49fcee3926b4a7aa4af")  # pinned, so the file can't change
 
 env = make_atari_env("PongNoFrameskip-v4", n_envs=1, env_kwargs={"render_mode": "rgb_array"})
 env = VecTransposeImage(VecFrameStack(env, n_stack=4))
