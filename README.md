@@ -2,7 +2,7 @@
 
 An implementation of Proximal Policy Optimization (PPO) in PyTorch that learns to play Atari Pong from raw pixels. I built it to understand how PPO works, starting with CartPole and then moving to Pong.
 
-After 10 million training steps, the agent won all 8 of its test games against the built-in opponent, with an average score of **+19.6 out of a possible +21**.
+After 10 million training steps, the agent won all 8 of its test games against the built-in opponent, with an average score of **+19.6 out of a possible +21**. I then trained a second agent purely by [playing against itself](#self-play), and it beat the first one 20 games to 0.
 
 ## Results
 
@@ -36,12 +36,21 @@ flowchart TD
 
 This loop runs about 9,800 times over 10 million steps.
 
+### The network
+
+About 1.7 million parameters turn the last 4 frames into an action and a value. The images below are real activations from the self-play agent during a game:
+
+![The Pong network, from input frames through three convolutional layers to the actor and critic](assets/network-diagram.png)
+
 The network, rollout collection, GAE, loss and training loop are written from scratch. Gymnasium and Stable-Baselines3 provide the game environments and Atari preprocessing.
 
 | File | Purpose |
 |---|---|
 | `ppo.py` | GAE, the PPO loss, and the CartPole agent |
 | `ppo_pong.py` | The Pong network and training loop |
+| `selfplay.py` | Self-play training |
+| `measure_selfplay.py` | Play the newest snapshot against random moves and older snapshots |
+| `two_player_pong.py`, `two_player_experiment.py` | The two-player game and the baseline test |
 | `watch_pong.py`, `watch.py` | Watch the trained agents play |
 | `train.py`, `play.py` | Stable-Baselines3 version, for comparison |
 
@@ -53,13 +62,17 @@ Requires [uv](https://docs.astral.sh/uv/).
 uv sync
 uv run watch_pong.py    # record the trained agent to videos/
 uv run ppo_pong.py      # train from scratch (overwrites pong.pt)
+uv run selfplay.py      # train by self-play (overwrites selfplay.pt)
+uv run measure_selfplay.py    # measure progress (needs the snapshots from selfplay.py)
 ```
 
-## Self-play (in progress)
+## Self-play
 
-The next goal is an agent that learns by playing against itself. The current agent has only ever faced one opponent, so self-play should make its policy more robust by giving it an opponent that keeps changing and improving.
+Next, I trained a new agent from scratch by having it play against itself. The first agent has only ever faced one opponent, so the aim of self-play is a more robust policy, learned from an opponent that keeps changing and improving.
 
-As a first step, I tested whether the trained agent could already play the two-player version of Pong, over 40 games per matchup:
+### Baseline: the first agent
+
+Before training, I tested whether the first agent could already play the two-player version of Pong, over 40 games per matchup:
 
 | Matchup | Wins | Average score (95% margin) |
 |---|:---:|:---:|
@@ -68,10 +81,51 @@ As a first step, I tested whether the trained agent could already play the two-p
 | Trained agent (left paddle) vs random | 21/40 | +1.0 ± 3.5 |
 | Random vs random | 23/40 | +1.8 ± 3.4 |
 
-**The agent did no better than random moves.** The control uses the same frame processing and still wins every game, so that code is not the cause. The likely reason is that the agent only learned the situations its usual opponent creates: the two-player game looks the same, but in my tests the ball moved at steeper angles.
+**The agent did no better than random moves.** The control uses the same frame processing and still wins every game, so that code is not the cause. The likely reason is that the agent only learned the situations its usual opponent creates. In the two-player game the ball moved at steeper angles, and replaying games showed one cause: holding the fire button during a hit sends the ball up or down 2 to 4 times faster. Random players hold it half the time.
 
 ![Trained agent on the right against random moves in two-player Pong](assets/two-player-baseline.gif)
 
 *One game, with the trained agent on the right. It does well here, but its scores across the 40 games ranged from -19 to +21.*
 
-Reproduce it with `uv run two_player_experiment.py`. Next: train an agent through self-play and measure it against this baseline.
+Reproduce it with `uv run two_player_experiment.py`.
+
+### Results: the self-play agent
+
+One network controls both paddles for 10 million steps. The left player sees a mirrored screen, so both sides look the same to the network. These clips show it playing itself at three points in training:
+
+| Start | 2M steps | 10M steps |
+|:---:|:---:|:---:|
+| ![Untrained agent playing itself](assets/selfplay-start.gif) | ![Agent playing itself after 2M steps](assets/selfplay-middle.gif) | ![Fully trained agent playing itself](assets/selfplay-final.gif) |
+
+In self-play the average training score is always about 0, because one side's gain is the other's loss. To measure progress, the final agent instead played 20 games against each opponent below, switching sides every game:
+
+| Opponent | Win rate | Average score |
+|---|:---:|:---:|
+| **First agent (`pong.pt`)** | **100%** | **+20.2** |
+| Random moves | 100% | +20.4 |
+| Snapshot at the start | 100% | +19.8 |
+| Snapshot at 2M steps | 100% | +16.4 |
+| Snapshot at 4M steps | 100% | +11.9 |
+| Snapshot at 6M steps | 80% | +5.8 |
+| Snapshot at 8M steps | 65% | +2.5 |
+| Snapshot at 9M steps (19 games finished) | 53% | +0.6 |
+| Control: itself | 50% | -1.2 |
+
+All 13 matchups are in [`results/selfplay_progress.json`](results/selfplay_progress.json).
+
+**The agent kept improving.** The older the snapshot, the bigger the win, with no sign of it forgetting how to beat earlier versions. It also won every game against the first agent, an opponent it never trained with.
+
+![Self-play agent on the right against the first agent](assets/selfplay-vs-first.gif)
+
+*The self-play agent (right) against the first agent (left).*
+
+[Watch a full game of the self-play agent against itself](assets/selfplay-full-game.mp4) (2 minutes, at double speed).
+
+This is a single training run, and with 20 games per opponent, small differences could be luck. The first agent is also a weak opponent in this version of the game, so stronger and more varied opponents would be a better test of robustness.
+
+## Future work
+
+- **Next: pixels vs exact positions.** Train a "privileged" agent by self-play that reads ball and paddle positions and velocities from the emulator's memory, then play it against the visual agent
+- Test the self-play agent against the built-in opponent
+- Repeat the training with different random seeds
+- Train against a pool of past snapshots, for more varied opponents

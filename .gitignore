@@ -14,3 +14,6 @@ videos/
 
 # Secrets
 .env
+
+# Self-play snapshots (about 6 MB each)
+snapshots/
