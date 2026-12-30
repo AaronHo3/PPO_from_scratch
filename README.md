@@ -2,7 +2,7 @@
 
 An implementation of Proximal Policy Optimization (PPO) in PyTorch that learns to play Atari Pong from raw pixels. I built it to understand how PPO works, starting with CartPole and then moving to Pong.
 
-After 10 million training steps, the agent won all 8 of its test games against the built-in opponent, with an average score of **+19.6 out of a possible +21**.
+After 10 million training steps, the agent won all 8 of its test games against the built-in opponent, with an average score of **+19.6 out of a possible +21**. I then trained a second agent purely by [playing against itself](#self-play), and it beat the first one 20 games to 0.
 
 ## Results
 
@@ -35,6 +35,12 @@ flowchart TD
 4. **Update:** the weights change 16 times per training iteration, then the agent plays again with fresh data.
 
 This loop runs about 9,800 times over 10 million steps.
+
+### The network
+
+About 1.7 million parameters turn the last 4 frames into an action and a value. The images below are real activations from the self-play agent during a game:
+
+![The Pong network, from input frames through three convolutional layers to the actor and critic](assets/network-diagram.png)
 
 The network, rollout collection, GAE, loss and training loop are written from scratch. Gymnasium and Stable-Baselines3 provide the game environments and Atari preprocessing.
 
@@ -75,7 +81,7 @@ Before training, I tested whether the first agent could already play the two-pla
 | Trained agent (left paddle) vs random | 21/40 | +1.0 ± 3.5 |
 | Random vs random | 23/40 | +1.8 ± 3.4 |
 
-**The agent did no better than random moves.** The control uses the same frame processing and still wins every game, so that code is not the cause. The likely reason is that the agent only learned the situations its usual opponent creates: the two-player game looks the same, but in my tests the ball moved at steeper angles.
+**The agent did no better than random moves.** The control uses the same frame processing and still wins every game, so that code is not the cause. The likely reason is that the agent only learned the situations its usual opponent creates. In the two-player game the ball moved at steeper angles, and replaying games showed one cause: holding the fire button during a hit sends the ball up or down 2 to 4 times faster. Random players hold it half the time.
 
 ![Trained agent on the right against random moves in two-player Pong](assets/two-player-baseline.gif)
 
@@ -113,10 +119,13 @@ All 13 matchups are in [`results/selfplay_progress.json`](results/selfplay_progr
 
 *The self-play agent (right) against the first agent (left).*
 
+[Watch a full game of the self-play agent against itself](assets/selfplay-full-game.mp4) (2 minutes, at double speed).
+
 This is a single training run, and with 20 games per opponent, small differences could be luck. The first agent is also a weak opponent in this version of the game, so stronger and more varied opponents would be a better test of robustness.
 
 ## Future work
 
+- **Next: pixels vs exact positions.** Train a "privileged" agent by self-play that reads ball and paddle positions and velocities from the emulator's memory, then play it against the visual agent
 - Test the self-play agent against the built-in opponent
 - Repeat the training with different random seeds
 - Train against a pool of past snapshots, for more varied opponents
