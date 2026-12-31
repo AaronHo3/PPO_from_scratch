@@ -78,6 +78,85 @@
    }
   }
  },
+ "own_gap_no_anneal": {
+  "total": {
+   "games": 119,
+   "wins": 104,
+   "margin": 7.21,
+   "low": 6.23,
+   "high": 8.24,
+   "points": [
+    2443,
+    1585
+   ],
+   "played": 120
+  },
+  "seeds": {
+   "seed_0": {
+    "games": 40,
+    "wins": 36,
+    "margin": 7.58,
+    "low": 5.83,
+    "high": 9.15,
+    "points": [
+     824,
+     521
+    ]
+   },
+   "seed_1": {
+    "games": 40,
+    "wins": 31,
+    "margin": 5.9,
+    "low": 4.03,
+    "high": 7.73,
+    "points": [
+     806,
+     570
+    ]
+   },
+   "seed_2": {
+    "games": 39,
+    "wins": 37,
+    "margin": 8.18,
+    "low": 6.64,
+    "high": 9.51,
+    "points": [
+     813,
+     494
+    ]
+   }
+  },
+  "returns": {
+   "privileged": {
+    "serve": {
+     "rate": 0.903,
+     "low": 0.889,
+     "high": 0.917,
+     "n": 1650
+    },
+    "rally": {
+     "rate": 0.809,
+     "low": 0.8,
+     "high": 0.819,
+     "n": 7576
+    }
+   },
+   "visual": {
+    "serve": {
+     "rate": 0.953,
+     "low": 0.945,
+     "high": 0.961,
+     "n": 2417
+    },
+    "rally": {
+     "rate": 0.692,
+     "low": 0.682,
+     "high": 0.701,
+     "n": 7621
+    }
+   }
+  }
+ },
  "relative_no_anneal": {
   "total": {
    "games": 119,

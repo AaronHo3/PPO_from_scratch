@@ -67,6 +67,8 @@ EXPERIMENTS = {
     "zoomed": replace(FIXED, zoom=True),
     # the two best changes from the first screening, together
     "relative_no_anneal": replace(FIXED, relative=True, anneal=False),
+    # the simplest version of that: only the input that mattered
+    "own_gap_no_anneal": replace(FIXED, extras=("own_gap",), anneal=False),
 }
 
 

@@ -21,6 +21,7 @@ LABELS = {
     "only_flags": "+ approaching and visible only", "only_walls": "+ distance to walls only",
     "all_but_own_gap": "+ all except own paddle gap", "gap_tiny": "+ own paddle gap, tiny scale",
     "zoomed": "original heights, scaled up", "relative_no_anneal": "+ all 8, no annealing",
+    "own_gap_no_anneal": "+ own paddle gap, no annealing",
 }
 
 
