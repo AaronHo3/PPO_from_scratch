@@ -1,0 +1,294 @@
+{
+ "A": "checkpoints/privileged_v1.pt",
+ "B": "snapshots/snapshot_04000.pt",
+ "a_greedy": false,
+ "b_greedy": false,
+ "choices": {
+  "A": {
+   "entropy": 1.127,
+   "movement_entropy": 0.637,
+   "action_share": [
+    8250,
+    14824,
+    7548,
+    9731,
+    10867,
+    14744
+   ],
+   "fire_probability": {
+    "all": 0.612,
+    "ball_hidden": 0.626,
+    "ball_coming": 0.468,
+    "ball_coming_and_rising": 0.539,
+    "ball_coming_and_falling": 0.395,
+    "paddle_moving_up": 0.457,
+    "paddle_still": 0.538,
+    "paddle_moving_down": 0.463
+   }
+  },
+  "B": {
+   "entropy": 1.387,
+   "movement_entropy": 0.843,
+   "action_share": [
+    9242,
+    10515,
+    10198,
+    9266,
+    11827,
+    14916
+   ],
+   "fire_probability": {
+    "all": 0.562,
+    "ball_hidden": 0.495,
+    "ball_coming": 0.56,
+    "ball_coming_and_rising": 0.555,
+    "ball_coming_and_falling": 0.575,
+    "paddle_moving_up": 0.578,
+    "paddle_still": 0.546,
+    "paddle_moving_down": 0.544
+   }
+  }
+ },
+ "games": [
+  {
+   "number": 0,
+   "seed": 2000,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 18,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3531,
+   "emulator_frames": 14122
+  },
+  {
+   "number": 1,
+   "seed": 2000,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 21,
+   "b_points": 20,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3895,
+   "emulator_frames": 15577
+  },
+  {
+   "number": 2,
+   "seed": 2001,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 11,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 2942,
+   "emulator_frames": 11768
+  },
+  {
+   "number": 3,
+   "seed": 2001,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 15,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3669,
+   "emulator_frames": 14675
+  },
+  {
+   "number": 4,
+   "seed": 2002,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 4,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 2342,
+   "emulator_frames": 9367
+  },
+  {
+   "number": 5,
+   "seed": 2002,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 21,
+   "b_points": 20,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 4351,
+   "emulator_frames": 17403
+  },
+  {
+   "number": 6,
+   "seed": 2003,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 19,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3537,
+   "emulator_frames": 14146
+  },
+  {
+   "number": 7,
+   "seed": 2003,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 14,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3132,
+   "emulator_frames": 12526
+  },
+  {
+   "number": 8,
+   "seed": 2004,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 14,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3316,
+   "emulator_frames": 13263
+  },
+  {
+   "number": 9,
+   "seed": 2004,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 21,
+   "b_points": 17,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3490,
+   "emulator_frames": 13957
+  },
+  {
+   "number": 10,
+   "seed": 2005,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 9,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 2966,
+   "emulator_frames": 11863
+  },
+  {
+   "number": 11,
+   "seed": 2005,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 7,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 2696,
+   "emulator_frames": 10784
+  },
+  {
+   "number": 12,
+   "seed": 2006,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 10,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 2962,
+   "emulator_frames": 11847
+  },
+  {
+   "number": 13,
+   "seed": 2006,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 13,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3402,
+   "emulator_frames": 13605
+  },
+  {
+   "number": 14,
+   "seed": 2007,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 6,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 2778,
+   "emulator_frames": 11109
+  },
+  {
+   "number": 15,
+   "seed": 2007,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 21,
+   "b_points": 15,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3692,
+   "emulator_frames": 14766
+  },
+  {
+   "number": 16,
+   "seed": 2008,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 15,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 3362,
+   "emulator_frames": 13447
+  },
+  {
+   "number": 17,
+   "seed": 2008,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 19,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 4468,
+   "emulator_frames": 17872
+  },
+  {
+   "number": 18,
+   "seed": 2009,
+   "a_side": "right",
+   "finished": true,
+   "a_points": 9,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 2531,
+   "emulator_frames": 10123
+  },
+  {
+   "number": 19,
+   "seed": 2009,
+   "a_side": "left",
+   "finished": true,
+   "a_points": 10,
+   "b_points": 21,
+   "a_penalties": 0,
+   "b_penalties": 0,
+   "decisions": 2902,
+   "emulator_frames": 11606
+  }
+ ]
+}

@@ -9,3 +9,8 @@ dependencies = [
     "pettingzoo[atari]>=1.28.0",
     "stable-baselines3[extra]>=2.9.2",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
