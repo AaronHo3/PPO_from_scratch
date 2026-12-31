@@ -110,7 +110,7 @@ def collect_rollout(envs, net, obs, n_steps, device):
     the final scores of finished games are returned to track progress.
     """
     n_envs = envs.num_envs
-    all_obs = torch.zeros(n_steps, n_envs, 4, 84, 84, dtype=torch.uint8, device=device)
+    all_obs = torch.zeros(n_steps, *obs.shape, dtype=obs.dtype, device=device)
     actions = torch.zeros(n_steps, n_envs, dtype=torch.long, device=device)
     log_probs = torch.zeros(n_steps, n_envs, device=device)
     values = torch.zeros(n_steps, n_envs, device=device)
@@ -134,12 +134,13 @@ def collect_rollout(envs, net, obs, n_steps, device):
     return all_obs, actions, log_probs, values, rewards, dones, obs, scores
 
 def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-4, clip=0.1,
-          envs=None, save_path="pong.pt", snapshot_dir=None):
+          envs=None, save_path="pong.pt", snapshot_dir=None, net=None):
     """Train the Pong agent, saving it to save_path along the way.
 
     envs is the set of games to play. By default that is Pong against the built-in
     opponent; selfplay.py passes in two-player games instead. If snapshot_dir is given,
     a separate copy is kept at every save, so older versions can be compared later.
+    net is the network to train, by default an AtariActorCritic that sees pixels.
 
     This connects all the pieces: collect a rollout, compute advantages, then update
     the network with ppo_loss. The learning rate and clip range shrink towards 0, so
@@ -147,7 +148,7 @@ def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-
     games, from -21 (lost every point) to +21 (won every point).
     """
     envs = envs or make_envs()
-    net = AtariActorCritic(n_actions=envs.action_space.n).to(device)
+    net = (net or AtariActorCritic(n_actions=envs.action_space.n)).to(device)
     optimizer = torch.optim.Adam(net.parameters(), lr=lr, eps=1e-5)
     obs = torch.as_tensor(envs.reset(), device=device)
 
@@ -169,7 +170,7 @@ def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-
             _, _, last_value = net.act(obs)
         advantages, returns = compute_gae(rewards, values, dones, last_value)
         # merge all games into one long batch
-        all_obs = all_obs.reshape(-1, 4, 84, 84)
+        all_obs = all_obs.reshape(-1, *all_obs.shape[2:])
         actions = actions.reshape(-1)
         log_probs = log_probs.reshape(-1)
         values = values.reshape(-1)

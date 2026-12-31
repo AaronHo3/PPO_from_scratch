@@ -1,0 +1,77 @@
+{
+  "agent": "snapshot_04881",
+  "results": [
+    {
+      "opponent": "random",
+      "win_rate": 1.0,
+      "average_score": 19.4,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_00000",
+      "win_rate": 1.0,
+      "average_score": 19.1,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_00500",
+      "win_rate": 0.95,
+      "average_score": 10.7,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_01000",
+      "win_rate": 0.95,
+      "average_score": 10.7,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_01500",
+      "win_rate": 1.0,
+      "average_score": 9.5,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_02000",
+      "win_rate": 1.0,
+      "average_score": 9.8,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_02500",
+      "win_rate": 0.95,
+      "average_score": 7.8,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_03000",
+      "win_rate": 0.9,
+      "average_score": 7.3,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_03500",
+      "win_rate": 0.5,
+      "average_score": 0.1,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_04000",
+      "win_rate": 0.65,
+      "average_score": 2.8,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_04500",
+      "win_rate": 0.65,
+      "average_score": 1.4,
+      "games": 20
+    },
+    {
+      "opponent": "snapshot_04881",
+      "win_rate": 0.7,
+      "average_score": 2.9,
+      "games": 20
+    }
+  ]
+}
