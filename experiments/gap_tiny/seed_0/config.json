@@ -1,0 +1,22 @@
+{
+  "experiment": "gap_tiny",
+  "seed": 0,
+  "steps": 2000000,
+  "options": {
+    "fix_velocity": true,
+    "fair_penalties": true,
+    "relative": false,
+    "extras": [
+      "own_gap"
+    ],
+    "gap_scale": 256,
+    "zoom": false,
+    "hidden": [
+      64,
+      64
+    ],
+    "activation": "tanh",
+    "orthogonal": false,
+    "anneal": true
+  }
+}

@@ -1,0 +1,1315 @@
+{
+ "all_but_own_gap": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -12.0
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -18.1
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -19.1
+   },
+   "average_margin": -16.400000000000002,
+   "serve_return": 0.4113821138211382,
+   "rally_return": 0.15323854660347552,
+   "training": {
+    "approx_kl": 6.278423825278878e-08,
+    "clip_fraction": 0.0504150390625,
+    "entropy": 1.2714486122131348,
+    "actor_loss": -2.1765081328339875e-05,
+    "critic_loss": 0.11223641037940979,
+    "grad_norm": 0.29644975066185,
+    "steps": 1986560,
+    "seconds": 414.74381971359253,
+    "explained_variance": 0.7731336951255798,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 14,
+    "margin": 2.6
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 3,
+    "margin": -6.8
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -13.0
+   },
+   "average_margin": -5.733333333333333,
+   "serve_return": 0.7523809523809524,
+   "rally_return": 0.5145844799119428,
+   "training": {
+    "approx_kl": 5.197216523811221e-08,
+    "clip_fraction": 0.05859375,
+    "entropy": 1.240534782409668,
+    "actor_loss": -1.5116704162210226e-05,
+    "critic_loss": 0.09153363108634949,
+    "grad_norm": 0.33818191289901733,
+    "steps": 1986560,
+    "seconds": 433.1179749965668,
+    "explained_variance": 0.25994259119033813,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 10,
+    "margin": 0.05
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -7.7
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -13.7
+   },
+   "average_margin": -7.116666666666667,
+   "serve_return": 0.754180602006689,
+   "rally_return": 0.49672489082969434,
+   "training": {
+    "approx_kl": 4.512548912316561e-08,
+    "clip_fraction": 0.0301513671875,
+    "entropy": 1.2846544981002808,
+    "actor_loss": -1.1520169209688902e-05,
+    "critic_loss": 0.11898240447044373,
+    "grad_norm": 0.28929218649864197,
+    "steps": 1986560,
+    "seconds": 412.58242082595825,
+    "explained_variance": 0.3565518260002136,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "gap_tiny": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 13,
+    "margin": 1.85
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 11,
+    "margin": -0.25
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 1,
+    "margin": -10.8
+   },
+   "average_margin": -3.066666666666667,
+   "serve_return": 0.7212389380530974,
+   "rally_return": 0.6095238095238096,
+   "training": {
+    "approx_kl": 4.336470738053322e-08,
+    "clip_fraction": 0.04052734375,
+    "entropy": 1.277664065361023,
+    "actor_loss": -1.382546906825155e-05,
+    "critic_loss": 0.09145407378673553,
+    "grad_norm": 0.3091296851634979,
+    "steps": 1986560,
+    "seconds": 405.8573100566864,
+    "explained_variance": 0.14205968379974365,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 11.3
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 19,
+    "margin": 9.4
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 7,
+    "margin": -1.6
+   },
+   "average_margin": 6.366666666666667,
+   "serve_return": 0.8389021479713604,
+   "rally_return": 0.7355658198614319,
+   "training": {
+    "approx_kl": 4.4426997192204e-08,
+    "clip_fraction": 0.044189453125,
+    "entropy": 1.1249635219573975,
+    "actor_loss": -1.457278267480433e-05,
+    "critic_loss": 0.0778973251581192,
+    "grad_norm": 0.2876778244972229,
+    "steps": 1986560,
+    "seconds": 428.8270869255066,
+    "explained_variance": 0.27094340324401855,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 11.35
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 18,
+    "margin": 7.65
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 4,
+    "margin": -4.65
+   },
+   "average_margin": 4.783333333333333,
+   "serve_return": 0.8199767711962834,
+   "rally_return": 0.7246031746031746,
+   "training": {
+    "approx_kl": 3.202148946002126e-08,
+    "clip_fraction": 0.029541015625,
+    "entropy": 1.1914087533950806,
+    "actor_loss": -1.1875083146151155e-05,
+    "critic_loss": 0.08713554590940475,
+    "grad_norm": 0.2854849398136139,
+    "steps": 1986560,
+    "seconds": 410.14200806617737,
+    "explained_variance": 0.24029004573822021,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "only_distance": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 8,
+    "margin": -2.4
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -8.3
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.0
+   },
+   "average_margin": -8.233333333333334,
+   "serve_return": 0.6663900414937759,
+   "rally_return": 0.49725776965265084,
+   "training": {
+    "approx_kl": 4.054163582623005e-08,
+    "clip_fraction": 0.0438232421875,
+    "entropy": 1.293700933456421,
+    "actor_loss": -1.52049760799855e-05,
+    "critic_loss": 0.11874324083328247,
+    "grad_norm": 0.2909972667694092,
+    "steps": 1986560,
+    "seconds": 408.8404629230499,
+    "explained_variance": 0.3687342405319214,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -12.35
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -13.05
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -18.05
+   },
+   "average_margin": -14.483333333333334,
+   "serve_return": 0.4991869918699187,
+   "rally_return": 0.2992383025027203,
+   "training": {
+    "approx_kl": 5.8353180065751076e-08,
+    "clip_fraction": 0.0567626953125,
+    "entropy": 1.1626245975494385,
+    "actor_loss": -1.5873039956204593e-05,
+    "critic_loss": 0.11767199635505676,
+    "grad_norm": 0.2858513593673706,
+    "steps": 1986560,
+    "seconds": 435.7782669067383,
+    "explained_variance": 0.6976525783538818,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -15.45
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.15
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -19.6
+   },
+   "average_margin": -16.400000000000002,
+   "serve_return": 0.4560975609756098,
+   "rally_return": 0.19482288828337874,
+   "training": {
+    "approx_kl": 3.975583240389824e-08,
+    "clip_fraction": 0.037841796875,
+    "entropy": 1.4278030395507812,
+    "actor_loss": -1.0799041774589568e-05,
+    "critic_loss": 0.12787868082523346,
+    "grad_norm": 0.28548523783683777,
+    "steps": 1986560,
+    "seconds": 415.28647804260254,
+    "explained_variance": 0.7104108333587646,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "only_flags": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -16.7
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -18.6
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -19.65
+   },
+   "average_margin": -18.316666666666666,
+   "serve_return": 0.308130081300813,
+   "rally_return": 0.13347457627118645,
+   "training": {
+    "approx_kl": 1.7891579773277044e-08,
+    "clip_fraction": 0.0179443359375,
+    "entropy": 1.4315822124481201,
+    "actor_loss": -1.3900076737627387e-05,
+    "critic_loss": 0.16299116611480713,
+    "grad_norm": 0.28113144636154175,
+    "steps": 1986560,
+    "seconds": 417.0483241081238,
+    "explained_variance": 0.6391394138336182,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 5,
+    "margin": -4.55
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -10.75
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -16.7
+   },
+   "average_margin": -10.666666666666666,
+   "serve_return": 0.6918032786885245,
+   "rally_return": 0.4393548387096774,
+   "training": {
+    "approx_kl": 3.1170202419161797e-08,
+    "clip_fraction": 0.0294189453125,
+    "entropy": 1.2131767272949219,
+    "actor_loss": -9.046219929587096e-06,
+    "critic_loss": 0.13159674406051636,
+    "grad_norm": 0.2751758098602295,
+    "steps": 1986560,
+    "seconds": 433.48021602630615,
+    "explained_variance": 0.460443377494812,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 3,
+    "margin": -6.35
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -11.2
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -17.1
+   },
+   "average_margin": -11.549999999999999,
+   "serve_return": 0.6124794745484401,
+   "rally_return": 0.3922955974842767,
+   "training": {
+    "approx_kl": 5.582842277362943e-08,
+    "clip_fraction": 0.055419921875,
+    "entropy": 1.2065446376800537,
+    "actor_loss": -2.217046858277172e-05,
+    "critic_loss": 0.16050958633422852,
+    "grad_norm": 0.2754072844982147,
+    "steps": 1986560,
+    "seconds": 414.0130560398102,
+    "explained_variance": 0.4973856806755066,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "only_opponent_gap": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 2,
+    "margin": -10.25
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -13.05
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -16.75
+   },
+   "average_margin": -13.35,
+   "serve_return": 0.5219869706840391,
+   "rally_return": 0.41160949868073876,
+   "training": {
+    "approx_kl": 2.0976585801690817e-08,
+    "clip_fraction": 0.0159912109375,
+    "entropy": 1.3298218250274658,
+    "actor_loss": -6.424277671612799e-06,
+    "critic_loss": 0.11159765720367432,
+    "grad_norm": 0.3031315505504608,
+    "steps": 1986560,
+    "seconds": 411.4444012641907,
+    "explained_variance": 0.5018283128738403,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 7,
+    "margin": -2.15
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 1,
+    "margin": -8.6
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.65
+   },
+   "average_margin": -8.466666666666667,
+   "serve_return": 0.6860949208992506,
+   "rally_return": 0.4635383639822448,
+   "training": {
+    "approx_kl": 3.2567186281085014e-08,
+    "clip_fraction": 0.032958984375,
+    "entropy": 1.1661099195480347,
+    "actor_loss": -1.4341298083309084e-05,
+    "critic_loss": 0.09485109150409698,
+    "grad_norm": 0.2587982714176178,
+    "steps": 1986560,
+    "seconds": 434.01900911331177,
+    "explained_variance": 0.30499017238616943,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.7
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -15.35
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -18.1
+   },
+   "average_margin": -16.05,
+   "serve_return": 0.39186991869918697,
+   "rally_return": 0.35107731305449935,
+   "training": {
+    "approx_kl": 5.0749804358929396e-08,
+    "clip_fraction": 0.04052734375,
+    "entropy": 1.316720962524414,
+    "actor_loss": -1.552682078909129e-05,
+    "critic_loss": 0.10153629630804062,
+    "grad_norm": 0.32149362564086914,
+    "steps": 1986560,
+    "seconds": 412.6244122982025,
+    "explained_variance": 0.45912396907806396,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "only_own_gap": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 14.05
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 18,
+    "margin": 7.8
+   },
+   "visual_10M": {
+    "games": 19,
+    "wins": 14,
+    "margin": 1.631578947368421
+   },
+   "average_margin": 7.827192982456141,
+   "serve_return": 0.8793774319066148,
+   "rally_return": 0.753574115876599,
+   "training": {
+    "approx_kl": 3.383320290595293e-08,
+    "clip_fraction": 0.0380859375,
+    "entropy": 1.17049241065979,
+    "actor_loss": -9.838178812060505e-06,
+    "critic_loss": 0.04626322537660599,
+    "grad_norm": 0.22801072895526886,
+    "steps": 1986560,
+    "seconds": 404.0002896785736,
+    "explained_variance": 0.03987908363342285,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 13.75
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 9.4
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 13,
+    "margin": 2.65
+   },
+   "average_margin": 8.6,
+   "serve_return": 0.869625520110957,
+   "rally_return": 0.764522417153996,
+   "training": {
+    "approx_kl": 3.017339622601867e-08,
+    "clip_fraction": 0.028564453125,
+    "entropy": 1.0880162715911865,
+    "actor_loss": -1.5134697605390102e-05,
+    "critic_loss": 0.06561827659606934,
+    "grad_norm": 0.22859665751457214,
+    "steps": 1986560,
+    "seconds": 428.66234278678894,
+    "explained_variance": 0.22444260120391846,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 12.1
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 18,
+    "margin": 7.9
+   },
+   "visual_10M": {
+    "games": 19,
+    "wins": 7,
+    "margin": -1.631578947368421
+   },
+   "average_margin": 6.12280701754386,
+   "serve_return": 0.8650602409638555,
+   "rally_return": 0.7238394964594808,
+   "training": {
+    "approx_kl": 3.712193574756384e-08,
+    "clip_fraction": 0.0352783203125,
+    "entropy": 1.1702003479003906,
+    "actor_loss": -1.8139333405997604e-05,
+    "critic_loss": 0.09157885611057281,
+    "grad_norm": 0.237595334649086,
+    "steps": 1986560,
+    "seconds": 407.71993494033813,
+    "explained_variance": 0.21865558624267578,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "only_rel_velocity": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.95
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -15.1
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -18.95
+   },
+   "average_margin": -16.333333333333332,
+   "serve_return": 0.45691056910569106,
+   "rally_return": 0.2985781990521327,
+   "training": {
+    "approx_kl": 5.806214176118374e-08,
+    "clip_fraction": 0.043701171875,
+    "entropy": 1.3474055528640747,
+    "actor_loss": -1.7638456483837217e-05,
+    "critic_loss": 0.18394005298614502,
+    "grad_norm": 0.2427425980567932,
+    "steps": 1986560,
+    "seconds": 415.31406116485596,
+    "explained_variance": 0.5939456224441528,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -10.85
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -13.05
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -16.8
+   },
+   "average_margin": -13.566666666666668,
+   "serve_return": 0.5739837398373984,
+   "rally_return": 0.36715391229578676,
+   "training": {
+    "approx_kl": 3.675813786685467e-08,
+    "clip_fraction": 0.0321044921875,
+    "entropy": 1.2530349493026733,
+    "actor_loss": -1.2443138984963298e-05,
+    "critic_loss": 0.12275751680135727,
+    "grad_norm": 0.24672362208366394,
+    "steps": 1986560,
+    "seconds": 434.537770986557,
+    "explained_variance": 0.46340686082839966,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 4,
+    "margin": -5.55
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -11.1
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -16.95
+   },
+   "average_margin": -11.199999999999998,
+   "serve_return": 0.6052416052416052,
+   "rally_return": 0.3865276663993585,
+   "training": {
+    "approx_kl": 2.8747308533638716e-08,
+    "clip_fraction": 0.02587890625,
+    "entropy": 1.2414309978485107,
+    "actor_loss": -1.4510624168906361e-05,
+    "critic_loss": 0.14825601875782013,
+    "grad_norm": 0.2556517720222473,
+    "steps": 1986560,
+    "seconds": 411.444589138031,
+    "explained_variance": 0.5104053020477295,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "only_walls": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 3,
+    "margin": -7.25
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.75
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -18.05
+   },
+   "average_margin": -13.35,
+   "serve_return": 0.5401639344262295,
+   "rally_return": 0.294238683127572,
+   "training": {
+    "approx_kl": 3.758759703487158e-08,
+    "clip_fraction": 0.027587890625,
+    "entropy": 1.2212255001068115,
+    "actor_loss": -1.3795557606499642e-05,
+    "critic_loss": 0.10503756999969482,
+    "grad_norm": 0.24612528085708618,
+    "steps": 1986560,
+    "seconds": 414.59683990478516,
+    "explained_variance": 0.7488526105880737,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 10,
+    "margin": -0.2
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -9.4
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.35
+   },
+   "average_margin": -7.983333333333333,
+   "serve_return": 0.7285595337218984,
+   "rally_return": 0.4519289650949173,
+   "training": {
+    "approx_kl": 6.116897566244006e-08,
+    "clip_fraction": 0.0758056640625,
+    "entropy": 1.224984884262085,
+    "actor_loss": -2.220970782218501e-05,
+    "critic_loss": 0.1058202013373375,
+    "grad_norm": 0.3059902787208557,
+    "steps": 1986560,
+    "seconds": 432.15305614471436,
+    "explained_variance": 0.38406360149383545,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 9,
+    "margin": -1.1
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 2,
+    "margin": -8.85
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -16.7
+   },
+   "average_margin": -8.883333333333333,
+   "serve_return": 0.6627615062761506,
+   "rally_return": 0.443758573388203,
+   "training": {
+    "approx_kl": 3.0420778784900904e-08,
+    "clip_fraction": 0.0284423828125,
+    "entropy": 1.2258830070495605,
+    "actor_loss": -1.264129241462797e-05,
+    "critic_loss": 0.14417563378810883,
+    "grad_norm": 0.2731357216835022,
+    "steps": 1986560,
+    "seconds": 410.3214867115021,
+    "explained_variance": 0.269475519657135,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "relative_no_anneal": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 14.7
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 13.15
+   },
+   "visual_10M": {
+    "games": 19,
+    "wins": 18,
+    "margin": 5.421052631578948
+   },
+   "average_margin": 11.090350877192982,
+   "serve_return": 0.8928,
+   "rally_return": 0.8071454611738972,
+   "training": {
+    "approx_kl": 0.0006855336250737309,
+    "clip_fraction": 0.032958984375,
+    "entropy": 0.7905724048614502,
+    "actor_loss": -0.0015554545680060983,
+    "critic_loss": 0.06638401001691818,
+    "grad_norm": 0.2928040623664856,
+    "steps": 1986560,
+    "seconds": 406.1598951816559,
+    "explained_variance": 0.2972511053085327,
+    "clip_range": 0.1,
+    "learning_rate": 0.00025
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 16.2
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 14.35
+   },
+   "visual_10M": {
+    "games": 19,
+    "wins": 17,
+    "margin": 7.894736842105263
+   },
+   "average_margin": 12.814912280701753,
+   "serve_return": 0.9184466019417475,
+   "rally_return": 0.8325178773052314,
+   "training": {
+    "approx_kl": 0.0007707222830504179,
+    "clip_fraction": 0.037353515625,
+    "entropy": 0.9382665157318115,
+    "actor_loss": -0.0016277491813525558,
+    "critic_loss": 0.05654022842645645,
+    "grad_norm": 0.3298495411872864,
+    "steps": 1986560,
+    "seconds": 428.7503991127014,
+    "explained_variance": 0.3733489513397217,
+    "clip_range": 0.1,
+    "learning_rate": 0.00025
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 14.95
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 11.3
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 18,
+    "margin": 7.5
+   },
+   "average_margin": 11.25,
+   "serve_return": 0.8993399339933993,
+   "rally_return": 0.7911954765751211,
+   "training": {
+    "approx_kl": 0.0008354700403288007,
+    "clip_fraction": 0.04052734375,
+    "entropy": 0.885474681854248,
+    "actor_loss": -0.0014920139219611883,
+    "critic_loss": 0.06827820837497711,
+    "grad_norm": 0.34759366512298584,
+    "steps": 1986560,
+    "seconds": 405.0649721622467,
+    "explained_variance": 0.308535635471344,
+    "clip_range": 0.1,
+    "learning_rate": 0.00025
+   }
+  }
+ },
+ "zoomed": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 16,
+    "margin": 3.95
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 10,
+    "margin": -1.75
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 1,
+    "margin": -9.45
+   },
+   "average_margin": -2.4166666666666665,
+   "serve_return": 0.7130044843049327,
+   "rally_return": 0.6205420827389444,
+   "training": {
+    "approx_kl": 3.9828591980040073e-08,
+    "clip_fraction": 0.0391845703125,
+    "entropy": 1.2328615188598633,
+    "actor_loss": -1.62826654559467e-05,
+    "critic_loss": 0.05883517116308212,
+    "grad_norm": 0.2991328537464142,
+    "steps": 1986560,
+    "seconds": 396.589741230011,
+    "explained_variance": 0.13105350732803345,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 10.85
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 18,
+    "margin": 6.85
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 8,
+    "margin": -2.1
+   },
+   "average_margin": 5.2,
+   "serve_return": 0.830102622576967,
+   "rally_return": 0.7269938650306749,
+   "training": {
+    "approx_kl": 4.133471520617604e-08,
+    "clip_fraction": 0.0428466796875,
+    "entropy": 1.2000243663787842,
+    "actor_loss": -1.5936799172777683e-05,
+    "critic_loss": 0.09986048936843872,
+    "grad_norm": 0.35362038016319275,
+    "steps": 1986560,
+    "seconds": 418.58830165863037,
+    "explained_variance": 0.27105629444122314,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 12.45
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 19,
+    "margin": 7.05
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 6,
+    "margin": -3.1
+   },
+   "average_margin": 5.466666666666666,
+   "serve_return": 0.8427895981087471,
+   "rally_return": 0.7305019305019305,
+   "training": {
+    "approx_kl": 5.774199962615967e-08,
+    "clip_fraction": 0.05078125,
+    "entropy": 1.1640996932983398,
+    "actor_loss": -1.8931554222945124e-05,
+    "critic_loss": 0.06289611011743546,
+    "grad_norm": 0.3519760072231293,
+    "steps": 1986560,
+    "seconds": 399.07898211479187,
+    "explained_variance": 0.03524446487426758,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "fixed": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 6,
+    "margin": -4.25
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 1,
+    "margin": -11.15
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -16.3
+   },
+   "average_margin": -10.566666666666668,
+   "serve_return": 0.601312551271534,
+   "rally_return": 0.45217391304347826,
+   "training": {
+    "approx_kl": 3.465538611635566e-08,
+    "clip_fraction": 0.0338134765625,
+    "entropy": 1.2868818044662476,
+    "actor_loss": -1.073857129085809e-05,
+    "critic_loss": 0.1282355636358261,
+    "grad_norm": 0.2819969952106476,
+    "steps": 1986560,
+    "seconds": 384.42830181121826,
+    "explained_variance": 0.45838117599487305,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -8.5
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -11.2
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -15.3
+   },
+   "average_margin": -11.666666666666666,
+   "serve_return": 0.5487804878048781,
+   "rally_return": 0.4679245283018868,
+   "training": {
+    "approx_kl": 3.498280420899391e-08,
+    "clip_fraction": 0.0343017578125,
+    "entropy": 1.270841360092163,
+    "actor_loss": -1.7259961168747395e-05,
+    "critic_loss": 0.1113453060388565,
+    "grad_norm": 0.29193446040153503,
+    "steps": 1986560,
+    "seconds": 386.37529492378235,
+    "explained_variance": 0.2037484049797058,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 3,
+    "margin": -7.55
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -10.5
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -15.55
+   },
+   "average_margin": -11.200000000000001,
+   "serve_return": 0.5759803921568627,
+   "rally_return": 0.46255506607929514,
+   "training": {
+    "approx_kl": 2.6702764444053173e-08,
+    "clip_fraction": 0.0177001953125,
+    "entropy": 1.1979783773422241,
+    "actor_loss": -6.963349733268842e-06,
+    "critic_loss": 0.13338863849639893,
+    "grad_norm": 0.28214311599731445,
+    "steps": 1986560,
+    "seconds": 395.04863691329956,
+    "explained_variance": 0.46397751569747925,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "relative": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 14.15
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 9.05
+   },
+   "visual_10M": {
+    "games": 19,
+    "wins": 13,
+    "margin": 2.210526315789474
+   },
+   "average_margin": 8.470175438596492,
+   "serve_return": 0.8838174273858921,
+   "rally_return": 0.76827430293896,
+   "training": {
+    "approx_kl": 3.789318725466728e-08,
+    "clip_fraction": 0.0372314453125,
+    "entropy": 1.170717716217041,
+    "actor_loss": -1.4892328181304038e-05,
+    "critic_loss": 0.05301262438297272,
+    "grad_norm": 0.30093276500701904,
+    "steps": 1986560,
+    "seconds": 389.2589282989502,
+    "explained_variance": 0.16796237230300903,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 11.0
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 19,
+    "margin": 6.9
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 8,
+    "margin": -1.25
+   },
+   "average_margin": 5.55,
+   "serve_return": 0.8312284730195177,
+   "rally_return": 0.7291187739463602,
+   "training": {
+    "approx_kl": 5.702167982235551e-08,
+    "clip_fraction": 0.066650390625,
+    "entropy": 1.0823380947113037,
+    "actor_loss": -1.6756646800786257e-05,
+    "critic_loss": 0.05017971992492676,
+    "grad_norm": 0.2684708833694458,
+    "steps": 1986560,
+    "seconds": 389.7164890766144,
+    "explained_variance": 0.1993829607963562,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 20,
+    "margin": 14.15
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 19,
+    "margin": 8.9
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 10,
+    "margin": 0.85
+   },
+   "average_margin": 7.966666666666668,
+   "serve_return": 0.8653333333333333,
+   "rally_return": 0.75,
+   "training": {
+    "approx_kl": 5.3973053582012653e-08,
+    "clip_fraction": 0.0577392578125,
+    "entropy": 1.1587520837783813,
+    "actor_loss": -1.5550482203252614e-05,
+    "critic_loss": 0.08332528918981552,
+    "grad_norm": 0.2965480387210846,
+    "steps": 1986560,
+    "seconds": 398.9749639034271,
+    "explained_variance": 0.32340478897094727,
+    "clip_range": 0.0007172131147541006,
+    "learning_rate": 1.7930327868852514e-06
+   }
+  }
+ },
+ "no_anneal": {
+  "seed_0": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 16,
+    "margin": 5.75
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 6,
+    "margin": -2.35
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -12.1
+   },
+   "average_margin": -2.9,
+   "serve_return": 0.6660567246111619,
+   "rally_return": 0.6219825372367745,
+   "training": {
+    "approx_kl": 0.0010695987148210406,
+    "clip_fraction": 0.0458984375,
+    "entropy": 1.1587873697280884,
+    "actor_loss": -0.002406130312010646,
+    "critic_loss": 0.09860308468341827,
+    "grad_norm": 0.3738757371902466,
+    "steps": 1986560,
+    "seconds": 383.8445909023285,
+    "explained_variance": 0.1683768630027771,
+    "clip_range": 0.1,
+    "learning_rate": 0.00025
+   }
+  },
+  "seed_1": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 19,
+    "margin": 6.35
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 5,
+    "margin": -4.0
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -8.35
+   },
+   "average_margin": -2.0,
+   "serve_return": 0.6925892040256175,
+   "rally_return": 0.6402640264026402,
+   "training": {
+    "approx_kl": 0.0007769739022478461,
+    "clip_fraction": 0.0350341796875,
+    "entropy": 1.0252420902252197,
+    "actor_loss": -0.0013518021441996098,
+    "critic_loss": 0.105852410197258,
+    "grad_norm": 0.3572767376899719,
+    "steps": 1986560,
+    "seconds": 392.8726592063904,
+    "explained_variance": 0.38213998079299927,
+    "clip_range": 0.1,
+    "learning_rate": 0.00025
+   }
+  },
+  "seed_2": {
+   "visual_2M": {
+    "games": 20,
+    "wins": 16,
+    "margin": 5.15
+   },
+   "visual_4M": {
+    "games": 20,
+    "wins": 7,
+    "margin": -1.8
+   },
+   "visual_10M": {
+    "games": 20,
+    "wins": 0,
+    "margin": -10.0
+   },
+   "average_margin": -2.2166666666666663,
+   "serve_return": 0.7109090909090909,
+   "rally_return": 0.6094059405940594,
+   "training": {
+    "approx_kl": 0.000618644175119698,
+    "clip_fraction": 0.0289306640625,
+    "entropy": 1.0917030572891235,
+    "actor_loss": -0.001539532095193863,
+    "critic_loss": 0.09994351863861084,
+    "grad_norm": 0.37723755836486816,
+    "steps": 1986560,
+    "seconds": 392.1642608642578,
+    "explained_variance": 0.3378865718841553,
+    "clip_range": 0.1,
+    "learning_rate": 0.00025
+   }
+  }
+ }
+}
