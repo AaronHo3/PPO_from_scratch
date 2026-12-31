@@ -133,14 +133,36 @@ def collect_rollout(envs, net, obs, n_steps, device):
 
     return all_obs, actions, log_probs, values, rewards, dones, obs, scores
 
+STAT_NAMES = ["approx_kl", "clip_fraction", "entropy", "actor_loss", "critic_loss", "grad_norm"]
+
+
+@torch.no_grad()
+def update_stats(new_log_probs, old_log_probs, advantages, values, returns, entropy, clip, grad_norm):
+    """Measure one PPO update, in the order of STAT_NAMES.
+
+    approx_kl is how far the policy has moved from the one that played. clip_fraction is
+    how often that move was large enough for PPO to clip it.
+    """
+    log_ratio = new_log_probs - old_log_probs
+    ratio = log_ratio.exp()
+    actor_loss = -torch.min(ratio * advantages, ratio.clamp(1 - clip, 1 + clip) * advantages)
+    return torch.stack([
+        (ratio - 1 - log_ratio).mean(), ((ratio - 1).abs() > clip).float().mean(), entropy.mean(),
+        actor_loss.mean(), (returns - values).pow(2).mean(), grad_norm])
+
+
 def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-4, clip=0.1,
-          envs=None, save_path="pong.pt", snapshot_dir=None, net=None):
+          envs=None, save_path="pong.pt", snapshot_dir=None, net=None, min_lr=0.0,
+          anneal_clip=True, log=None):
     """Train the Pong agent, saving it to save_path along the way.
 
     envs is the set of games to play. By default that is Pong against the built-in
     opponent; selfplay.py passes in two-player games instead. If snapshot_dir is given,
     a separate copy is kept at every save, so older versions can be compared later.
     net is the network to train, by default an AtariActorCritic that sees pixels.
+    The learning rate never drops below min_lr, and anneal_clip=False keeps the clip
+    range fixed. If log is given, it is called after every iteration with a dict of
+    training health numbers (see update_stats).
 
     This connects all the pieces: collect a rollout, compute advantages, then update
     the network with ppo_loss. The learning rate and clip range shrink towards 0, so
@@ -159,7 +181,9 @@ def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-
 
     for iteration in range(n_iterations):
         remaining = 1 - iteration / n_iterations  # goes from 1 down to 0
-        optimizer.param_groups[0]["lr"] = lr * remaining
+        optimizer.param_groups[0]["lr"] = max(lr * remaining, min_lr)
+        clip_now = clip * remaining if anneal_clip else clip
+        stats = []
 
         # play
         all_obs, actions, log_probs, values, rewards, dones, obs, scores = collect_rollout(
@@ -190,12 +214,23 @@ def train(total_steps, device, n_steps=128, n_epochs=4, batch_size=256, lr=2.5e-
                     values=new_values,
                     returns=returns[idx],
                     entropy=entropy,
-                    clip=clip * remaining,
+                    clip=clip_now,
                 )
                 optimizer.zero_grad()
                 loss.backward()
-                nn.utils.clip_grad_norm_(net.parameters(), 0.5)
+                grad_norm = nn.utils.clip_grad_norm_(net.parameters(), 0.5)
                 optimizer.step()
+                if log:
+                    stats.append(update_stats(new_log_probs, log_probs[idx], adv, new_values,
+                                              returns[idx], entropy, clip_now, grad_norm))
+
+        if log:
+            averages = torch.stack(stats).mean(0).tolist()
+            explained = 1 - (returns - values).var() / (returns.var() + 1e-8)
+            log(dict(zip(STAT_NAMES, averages)) | {
+                "steps": (iteration + 1) * steps_per_iteration, "seconds": time.time() - start,
+                "explained_variance": explained.item(), "clip_range": clip_now,
+                "learning_rate": optimizer.param_groups[0]["lr"]})
 
         if iteration % 10 == 0 and recent_scores:
             steps = (iteration + 1) * steps_per_iteration

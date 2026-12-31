@@ -19,6 +19,7 @@ from diagnostics.rallies import find_flights
 from match import MatchPong
 from ppo import ActorCritic
 from ppo_pong import AtariActorCritic
+from privileged_experiment import Options, build_net, observe
 from two_player_pong import LEFT, RIGHT
 
 OUT = Path("results/diagnostics")
@@ -35,14 +36,25 @@ class Agent:
     def __init__(self, path, greedy=False):
         self.greedy, self.net = greedy, None
         self.view = 1           # which view it reads: 0 is pixels, 1 is numbers
+        self.options = None     # set for agents trained by privileged_experiment.py
         if path == "random":
             return
         weights = torch.load(path, map_location="cpu")
-        if "body.0.weight" in weights:
+        config = Path(path).with_name("config.json")
+        if config.exists():
+            self.options = Options(**json.loads(config.read_text())["options"])
+            self.net = build_net(self.options)
+        elif "body.0.weight" in weights:
             self.net, self.view = AtariActorCritic(n_actions=6), 0
         else:
             self.net = ActorCritic(obs_dim=8, n_actions=6)
         self.net.load_state_dict(weights)
+
+    def look(self, game, side):
+        """Return what this agent sees when playing on the given side of a game."""
+        if self.options:
+            return observe(np.array(game.history[-5:]), self.options)[side]
+        return game.views[self.view][side]
 
     @torch.no_grad()
     def choose(self, views):
@@ -62,12 +74,17 @@ class Recorder:
         self.match = MatchPong(seed)
         self.frames, self.rewards = [], []
         self.views = self.match.reset()
+        self.history = [self._ram()]    # like frames, but includes the starting position
         self.original_step = self.match.game.step
         self.match.game.step = self._step
 
+    def _ram(self):
+        return self.match.game.unwrapped.ale.getRAM()[RAM]
+
     def _step(self, actions):
         result = self.original_step(actions)
-        self.frames.append(self.match.game.unwrapped.ale.getRAM()[RAM])
+        self.frames.append(self._ram())
+        self.history.append(self.frames[-1])
         self.rewards.append((result[1][RIGHT], result[1][LEFT]))
         return result
 
@@ -93,7 +110,7 @@ def play_games(job):
         chances = {n: [None, None] for n in active}
         for which, agent in enumerate(agents):
             sides = [(n + which) % 2 for n in active]
-            views = [games[n].views[agent.view][side] for n, side in zip(active, sides)]
+            views = [agent.look(games[n], side) for n, side in zip(active, sides)]
             for n, side, action, prob in zip(active, sides, *agent.choose(views)):
                 chosen[n][side], chances[n][side] = int(action), prob
         for n in list(active):
