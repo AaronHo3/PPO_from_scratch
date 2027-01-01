@@ -1,0 +1,239 @@
+{
+ "only_own_gap": {
+  "total": {
+   "games": 120,
+   "wins": 64,
+   "margin": 0.84,
+   "low": -0.37,
+   "high": 2.1,
+   "points": [
+    2208,
+    2107
+   ],
+   "played": 120
+  },
+  "seeds": {
+   "seed_0": {
+    "games": 40,
+    "wins": 22,
+    "margin": 1.15,
+    "low": -0.97,
+    "high": 3.2,
+    "points": [
+     741,
+     695
+    ]
+   },
+   "seed_1": {
+    "games": 40,
+    "wins": 25,
+    "margin": 2.38,
+    "low": 0.23,
+    "high": 4.35,
+    "points": [
+     762,
+     667
+    ]
+   },
+   "seed_2": {
+    "games": 40,
+    "wins": 17,
+    "margin": -1.0,
+    "low": -3.1,
+    "high": 1.0,
+    "points": [
+     705,
+     745
+    ]
+   }
+  },
+  "returns": {
+   "privileged": {
+    "serve": {
+     "rate": 0.876,
+     "low": 0.859,
+     "high": 0.892,
+     "n": 2111
+    },
+    "rally": {
+     "rate": 0.749,
+     "low": 0.738,
+     "high": 0.761,
+     "n": 7363
+    }
+   },
+   "visual": {
+    "serve": {
+     "rate": 0.959,
+     "low": 0.95,
+     "high": 0.968,
+     "n": 2204
+    },
+    "rally": {
+     "rate": 0.713,
+     "low": 0.703,
+     "high": 0.722,
+     "n": 7367
+    }
+   }
+  }
+ },
+ "own_gap_no_anneal": {
+  "total": {
+   "games": 119,
+   "wins": 104,
+   "margin": 7.21,
+   "low": 6.23,
+   "high": 8.24,
+   "points": [
+    2443,
+    1585
+   ],
+   "played": 120
+  },
+  "seeds": {
+   "seed_0": {
+    "games": 40,
+    "wins": 36,
+    "margin": 7.58,
+    "low": 5.83,
+    "high": 9.15,
+    "points": [
+     824,
+     521
+    ]
+   },
+   "seed_1": {
+    "games": 40,
+    "wins": 31,
+    "margin": 5.9,
+    "low": 4.03,
+    "high": 7.73,
+    "points": [
+     806,
+     570
+    ]
+   },
+   "seed_2": {
+    "games": 39,
+    "wins": 37,
+    "margin": 8.18,
+    "low": 6.64,
+    "high": 9.51,
+    "points": [
+     813,
+     494
+    ]
+   }
+  },
+  "returns": {
+   "privileged": {
+    "serve": {
+     "rate": 0.903,
+     "low": 0.889,
+     "high": 0.917,
+     "n": 1650
+    },
+    "rally": {
+     "rate": 0.809,
+     "low": 0.8,
+     "high": 0.819,
+     "n": 7576
+    }
+   },
+   "visual": {
+    "serve": {
+     "rate": 0.953,
+     "low": 0.945,
+     "high": 0.961,
+     "n": 2417
+    },
+    "rally": {
+     "rate": 0.692,
+     "low": 0.682,
+     "high": 0.701,
+     "n": 7621
+    }
+   }
+  }
+ },
+ "relative_no_anneal": {
+  "total": {
+   "games": 119,
+   "wins": 94,
+   "margin": 5.91,
+   "low": 4.68,
+   "high": 7.02,
+   "points": [
+    2393,
+    1690
+   ],
+   "played": 120
+  },
+  "seeds": {
+   "seed_0": {
+    "games": 39,
+    "wins": 29,
+    "margin": 4.05,
+    "low": 1.97,
+    "high": 6.08,
+    "points": [
+     775,
+     617
+    ]
+   },
+   "seed_1": {
+    "games": 40,
+    "wins": 35,
+    "margin": 8.57,
+    "low": 6.82,
+    "high": 10.25,
+    "points": [
+     829,
+     486
+    ]
+   },
+   "seed_2": {
+    "games": 40,
+    "wins": 30,
+    "margin": 5.05,
+    "low": 2.95,
+    "high": 6.97,
+    "points": [
+     789,
+     587
+    ]
+   }
+  },
+  "returns": {
+   "privileged": {
+    "serve": {
+     "rate": 0.872,
+     "low": 0.856,
+     "high": 0.889,
+     "n": 1744
+    },
+    "rally": {
+     "rate": 0.801,
+     "low": 0.789,
+     "high": 0.812,
+     "n": 7452
+    }
+   },
+   "visual": {
+    "serve": {
+     "rate": 0.959,
+     "low": 0.949,
+     "high": 0.968,
+     "n": 2379
+    },
+    "rally": {
+     "rate": 0.691,
+     "low": 0.682,
+     "high": 0.699,
+     "n": 7486
+    }
+   }
+  }
+ }
+}

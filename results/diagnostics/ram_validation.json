@@ -1,0 +1,93 @@
+{
+  "positions": {
+    "frames": 24000,
+    "ball_visible_agrees": 0.9954583333333333,
+    "ball_x_agrees": 1.0,
+    "ball_y_agrees": 1.0,
+    "ball_x_range": [
+      49,
+      206
+    ],
+    "ball_y_range": [
+      45,
+      207
+    ],
+    "right_paddle_y_agrees": 1.0,
+    "right_paddle_y_range": [
+      38,
+      203
+    ],
+    "left_paddle_y_agrees": 1.0,
+    "left_paddle_y_range": [
+      38,
+      203
+    ],
+    "mirrored_ball_x_agrees": 1.0,
+    "mirrored_paddle_x": [
+      140,
+      140
+    ]
+  },
+  "velocities": {
+    "x_steady": {
+      "decisions": 4444,
+      "last_1_frames": {
+        "wrong_or_zero_direction": 0.0,
+        "average_error_px_per_frame": 0.001
+      },
+      "last_2_frames": {
+        "wrong_or_zero_direction": 0.0,
+        "average_error_px_per_frame": 0.002
+      },
+      "last_4_frames": {
+        "wrong_or_zero_direction": 0.0,
+        "average_error_px_per_frame": 0.002
+      }
+    },
+    "x_just_bounced": {
+      "decisions": 153,
+      "last_1_frames": {
+        "wrong_or_zero_direction": 0.144,
+        "average_error_px_per_frame": 0.487
+      },
+      "last_2_frames": {
+        "wrong_or_zero_direction": 0.301,
+        "average_error_px_per_frame": 0.758
+      },
+      "last_4_frames": {
+        "wrong_or_zero_direction": 0.523,
+        "average_error_px_per_frame": 1.503
+      }
+    },
+    "y_steady": {
+      "decisions": 3527,
+      "last_1_frames": {
+        "wrong_or_zero_direction": 0.004,
+        "average_error_px_per_frame": 0.385
+      },
+      "last_2_frames": {
+        "wrong_or_zero_direction": 0.004,
+        "average_error_px_per_frame": 0.385
+      },
+      "last_4_frames": {
+        "wrong_or_zero_direction": 0.004,
+        "average_error_px_per_frame": 0.388
+      }
+    },
+    "y_just_bounced": {
+      "decisions": 292,
+      "last_1_frames": {
+        "wrong_or_zero_direction": 0.243,
+        "average_error_px_per_frame": 1.73
+      },
+      "last_2_frames": {
+        "wrong_or_zero_direction": 0.264,
+        "average_error_px_per_frame": 2.057
+      },
+      "last_4_frames": {
+        "wrong_or_zero_direction": 0.49,
+        "average_error_px_per_frame": 3.013
+      }
+    }
+  }
+}

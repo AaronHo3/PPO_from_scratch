@@ -123,9 +123,36 @@ All 13 matchups are in [`results/selfplay_progress.json`](results/selfplay_progr
 
 This is a single training run, and with 20 games per opponent, small differences could be luck. The first agent is also a weak opponent in this version of the game, so stronger and more varied opponents would be a better test of robustness.
 
+## Pixels vs exact positions
+
+Would an agent that knows exactly where everything is beat one that only sees the screen? I trained a "privileged" agent by self-play that reads the ball and paddle positions and velocities from the emulator's memory, then played it against the visual self-play agent.
+
+**At first it lost badly**, winning only 6 of 100 games. It could have reached every ball it missed, but it kept misjudging easy ones. I retrained it with one change at a time, using 3 random seeds each:
+
+| Change (2M training steps) | Average margin vs the visual agent |
+|---|---:|
+| None | -17.0 |
+| Fix two bugs (velocity after a bounce, serve penalties) | -15.7 |
+| Bug fixes + bigger network | -12.9 |
+| Bug fixes + constant learning rate and clip range | -10.2 |
+| **Bug fixes + one new input** | **+0.9** |
+| **Bug fixes + new input + constant learning rate and clip range** | **+7.2** |
+
+**The input that mattered was the height gap between the ball and the agent's own paddle.** The agent already had both heights, so this added no new information. It only made it easier to learn from.
+
+![Learning curves of the privileged and visual agents](results/experiments/learning_curve.png)
+
+After 10M steps, the same as the visual agent, the new agent **won 102 of 120 games**. It was level with the finished visual agent after only about 1M steps, then levelled off.
+
+![The new privileged agent on the right against the visual agent](assets/privileged-new-vs-visual.gif)
+
+*The new privileged agent (right) against the visual agent (left). [Full game](assets/final-10M-vs-visual.mp4).*
+
+The visual agent was trained only once, and without the learning rate change, so part of the lead may come from that. The details, including what did not work, are in [why it lost](results/diagnostics/README.md) and [what fixed it](results/experiments/README.md).
+
 ## Future work
 
-- **Next: pixels vs exact positions.** Train a "privileged" agent by self-play that reads ball and paddle positions and velocities from the emulator's memory, then play it against the visual agent
+- Retrain the visual agent with a constant learning rate and clip range, for a fairer comparison
 - Test the self-play agent against the built-in opponent
 - Repeat the training with different random seeds
 - Train against a pool of past snapshots, for more varied opponents

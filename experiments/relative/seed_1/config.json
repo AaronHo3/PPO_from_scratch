@@ -1,0 +1,17 @@
+{
+  "experiment": "relative",
+  "seed": 1,
+  "steps": 2000000,
+  "options": {
+    "fix_velocity": true,
+    "fair_penalties": true,
+    "relative": true,
+    "hidden": [
+      64,
+      64
+    ],
+    "activation": "tanh",
+    "orthogonal": false,
+    "anneal": true
+  }
+}

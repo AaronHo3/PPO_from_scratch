@@ -1,0 +1,104 @@
+{
+  "games": [
+    {
+      "privileged_side": "right",
+      "privileged_score": -18.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -3.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": -10.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": 5.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": -16.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -7.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": 5.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -15.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": -7.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -6.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": -9.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -4.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": -16.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -13.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": -15.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -9.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": -7.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -12.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "right",
+      "privileged_score": -16.0,
+      "finished": true
+    },
+    {
+      "privileged_side": "left",
+      "privileged_score": -12.0,
+      "finished": true
+    }
+  ]
+}

@@ -16,8 +16,8 @@ from two_player_pong import TwoPlayerPong
 
 class SelfPlayEnvs:
     """Several two-player games, presented as one list of players."""
-    def __init__(self, n_games=8, seed=0):
-        self.games = [TwoPlayerPong(seed + i) for i in range(n_games)]
+    def __init__(self, n_games=8, seed=0, game_class=TwoPlayerPong):
+        self.games = [game_class(seed + i) for i in range(n_games)]
         self.num_envs = 2 * n_games  # each game has two players
         self.action_space = gym.spaces.Discrete(6)
         self.scores = np.zeros(n_games)              # right player's score in each game
