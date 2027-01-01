@@ -148,11 +148,33 @@ After 10M steps, the same as the visual agent, the new agent **won 102 of 120 ga
 
 *The new privileged agent (right) against the visual agent (left). [Full game](assets/final-10M-vs-visual.mp4).*
 
-The visual agent was trained only once, and without the learning rate change, so part of the lead may come from that. The details, including what did not work, are in [why it lost](results/diagnostics/README.md) and [what fixed it](results/experiments/README.md).
+The visual agent was trained only once, and without the learning rate change. I later trained one with that change, and it did worse, so that is unlikely to explain the lead. The details, including what did not work, are in [why it lost](results/diagnostics/README.md) and [what fixed it](results/experiments/README.md).
+
+## Teaching the visual agent
+
+Could the privileged agent teach a visual one? A new visual agent played against itself for 2M steps while the privileged agent told it, at every step, what it would have done. It then kept improving with PPO self-play for 8M more steps, without the teacher.
+
+![How the privileged agent teaches the visual agent](assets/teacher-student-diagram.png)
+
+**It learned about 10 times faster**, reaching the original visual agent's level after about 1M steps instead of 10M.
+
+| Student after 10M steps against | Games won | Average margin |
+|---|:---:|---:|
+| Original visual agent | 51 of 60 | +5.2 |
+| Same training without a teacher | 52 of 60 | +6.8 |
+| Its teacher | 17 of 60 | -3.9 |
+
+![Learning curves with and without a teacher](results/teacher_student/learning_curve.png)
+
+![The student on the right against the agent trained without a teacher](assets/student-vs-no-teacher.gif)
+
+*The student (right) against the agent trained without a teacher (left). [Full game](assets/student-final-vs-no-teacher.mp4).*
+
+It did not overtake its teacher, and each agent was trained only once. More in [the write-up](results/teacher_student/README.md).
 
 ## Future work
 
-- Retrain the visual agent with a constant learning rate and clip range, for a fairer comparison
+- Shrink the learning rate and clip range while the student improves with PPO, to see if it can pass its teacher
 - Test the self-play agent against the built-in opponent
 - Repeat the training with different random seeds
 - Train against a pool of past snapshots, for more varied opponents
