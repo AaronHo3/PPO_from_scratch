@@ -1,0 +1,7 @@
+{
+  "stage": "improve",
+  "seed": 0,
+  "steps": 8000000,
+  "start": "experiments/teacher_student/copy/seed_0/agent.pt",
+  "teacher": null
+}

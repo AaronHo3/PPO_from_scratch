@@ -1,0 +1,356 @@
+{
+ "final": {
+  "random": {
+   "played": 60,
+   "finished_only": {
+    "games": 60,
+    "wins": 60,
+    "margin": 19.97,
+    "low": 19.7,
+    "high": 20.22,
+    "points": [
+     1260,
+     62
+    ]
+   },
+   "counting_unfinished": {
+    "games": 60,
+    "wins": 60,
+    "margin": 19.97,
+    "low": 19.7,
+    "high": 20.22,
+    "points": [
+     1260,
+     62
+    ]
+   }
+  },
+  "visual_10M": {
+   "played": 60,
+   "finished_only": {
+    "games": 60,
+    "wins": 42,
+    "margin": 2.38,
+    "low": 0.87,
+    "high": 3.85,
+    "points": [
+     1169,
+     1026
+    ]
+   },
+   "counting_unfinished": {
+    "games": 60,
+    "wins": 42,
+    "margin": 2.38,
+    "low": 0.87,
+    "high": 3.85,
+    "points": [
+     1169,
+     1026
+    ]
+   }
+  },
+  "teacher": {
+   "played": 60,
+   "finished_only": {
+    "games": 29,
+    "wins": 2,
+    "margin": -8.38,
+    "low": -10.45,
+    "high": -5.79,
+    "points": [
+     340,
+     583
+    ]
+   },
+   "counting_unfinished": {
+    "games": 60,
+    "wins": 12,
+    "margin": -5.0,
+    "low": -6.68,
+    "high": -3.25,
+    "points": [
+     756,
+     1056
+    ]
+   }
+  }
+ },
+ "curve_vs_visual": {
+  "snapshot_00000": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 0,
+    "margin": -20.25,
+    "low": -20.6,
+    "high": -19.8,
+    "points": [
+     15,
+     420
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 0,
+    "margin": -20.25,
+    "low": -20.6,
+    "high": -19.8,
+    "points": [
+     15,
+     420
+    ]
+   }
+  },
+  "snapshot_00100": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 0,
+    "margin": -18.45,
+    "low": -19.0,
+    "high": -17.95,
+    "points": [
+     51,
+     420
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 0,
+    "margin": -18.45,
+    "low": -19.0,
+    "high": -17.95,
+    "points": [
+     51,
+     420
+    ]
+   }
+  },
+  "snapshot_00200": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.95,
+    "low": -16.35,
+    "high": -13.4,
+    "points": [
+     121,
+     420
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 0,
+    "margin": -14.95,
+    "low": -16.35,
+    "high": -13.4,
+    "points": [
+     121,
+     420
+    ]
+   }
+  },
+  "snapshot_00300": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 1,
+    "margin": -10.95,
+    "low": -13.15,
+    "high": -8.55,
+    "points": [
+     200,
+     419
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 1,
+    "margin": -10.95,
+    "low": -13.15,
+    "high": -8.55,
+    "points": [
+     200,
+     419
+    ]
+   }
+  },
+  "snapshot_00400": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 3,
+    "margin": -7.05,
+    "low": -9.5,
+    "high": -4.3,
+    "points": [
+     266,
+     407
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 3,
+    "margin": -7.05,
+    "low": -9.5,
+    "high": -4.3,
+    "points": [
+     266,
+     407
+    ]
+   }
+  },
+  "snapshot_00500": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 12,
+    "margin": -0.05,
+    "low": -2.95,
+    "high": 2.75,
+    "points": [
+     367,
+     368
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 12,
+    "margin": -0.05,
+    "low": -2.95,
+    "high": 2.75,
+    "points": [
+     367,
+     368
+    ]
+   }
+  },
+  "snapshot_00600": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 8,
+    "margin": -0.5,
+    "low": -3.6,
+    "high": 2.6,
+    "points": [
+     364,
+     374
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 8,
+    "margin": -0.5,
+    "low": -3.6,
+    "high": 2.6,
+    "points": [
+     364,
+     374
+    ]
+   }
+  },
+  "snapshot_00700": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 15,
+    "margin": 2.9,
+    "low": -0.55,
+    "high": 6.05,
+    "points": [
+     376,
+     318
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 15,
+    "margin": 2.9,
+    "low": -0.55,
+    "high": 6.05,
+    "points": [
+     376,
+     318
+    ]
+   }
+  },
+  "snapshot_00800": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 10,
+    "margin": 1.55,
+    "low": -1.55,
+    "high": 4.65,
+    "points": [
+     369,
+     338
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 10,
+    "margin": 1.55,
+    "low": -1.55,
+    "high": 4.65,
+    "points": [
+     369,
+     338
+    ]
+   }
+  },
+  "snapshot_00900": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 15,
+    "margin": 4.25,
+    "low": 1.55,
+    "high": 6.8,
+    "points": [
+     400,
+     315
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 15,
+    "margin": 4.25,
+    "low": 1.55,
+    "high": 6.8,
+    "points": [
+     400,
+     315
+    ]
+   }
+  },
+  "snapshot_00975": {
+   "played": 20,
+   "finished_only": {
+    "games": 20,
+    "wins": 11,
+    "margin": 1.25,
+    "low": -1.3,
+    "high": 3.65,
+    "points": [
+     381,
+     356
+    ]
+   },
+   "counting_unfinished": {
+    "games": 20,
+    "wins": 11,
+    "margin": 1.25,
+    "low": -1.3,
+    "high": 3.65,
+    "points": [
+     381,
+     356
+    ]
+   }
+  }
+ }
+}
