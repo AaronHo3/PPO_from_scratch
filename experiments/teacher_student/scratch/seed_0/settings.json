@@ -1,0 +1,7 @@
+{
+  "stage": "scratch",
+  "seed": 0,
+  "steps": 10000000,
+  "start": null,
+  "teacher": null
+}

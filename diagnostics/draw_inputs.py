@@ -38,12 +38,13 @@ def find_moment(agent):
         x, y, right_y, left_y = frames[-1]
         if (frames[:, 1] > 0).all() and x > frames[0][0] and 115 < x < 150 and 75 < y < 175 \
                 and 30 < abs(y - right_y) < 60 and abs(y - left_y) > 25:
-            return game.match.screen, frames
+            return game, frames
     raise SystemExit("No suitable moment found.")
 
 
 def main(path):
-    screen, frames = find_moment(Agent("experiments/relative/seed_0/agent.pt"))
+    game, frames = find_moment(Agent("experiments/relative/seed_0/agent.pt"))
+    screen = game.match.screen
     values = dict(zip(EXTRAS, observe(frames, EXPERIMENTS["relative"])[0][8:]))
     x, y, right_y, left_y = frames[-1]
     ball_x, ball_y = x - X_OFFSET + 1, y - Y_OFFSET + 2

@@ -1,0 +1,7 @@
+{
+  "stage": "copy",
+  "seed": 0,
+  "steps": 2000000,
+  "start": null,
+  "teacher": "experiments/full_10M/own_gap_no_anneal/seed_2/agent.pt"
+}
